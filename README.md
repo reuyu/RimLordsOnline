@@ -1,0 +1,237 @@
+![RimLords Online](media/banner/en_top.png)
+
+**English** | [한국어](README.ko.md)
+
+RimLords Online puts many RimWorld players on one planet that keeps running. You play your own colony at your own speed, and you can visit, trade with, serve, or conquer the colonies of other players.
+
+This repository holds the **dedicated server** and its manual. The mod itself is on the Steam Workshop.
+
+| | |
+|---|---|
+| Mod (Steam Workshop) | https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470 |
+| Server download | [Releases](../../releases/latest) |
+| Discord | https://discord.gg/dM9a7JYZWg |
+| Public server | `161.33.159.155`, port `7777` |
+
+![Two players build one colony together](media/en/1_coop.gif)
+
+![Raid another player, then occupy or destroy the colony](media/en/2_raid.gif)
+
+## Contents
+
+- [Open a server in five steps](#open-a-server-in-five-steps)
+- [Let friends connect](#let-friends-connect)
+- [Create the world and become admin](#create-the-world-and-become-admin)
+- [Settings](#settings)
+- [Console commands](#console-commands)
+- [Update the server or change the mod list](#update-the-server-or-change-the-mod-list)
+- [Back up and restore](#back-up-and-restore)
+- [Discord radio (optional)](#discord-radio-optional)
+- [Run on Linux](#run-on-linux)
+- [Troubleshooting](#troubleshooting)
+
+## Open a server in five steps
+
+You need a Windows 10 or 11 PC (64-bit). The server does not start RimWorld, so it is light. You can play on the same PC.
+
+1. Install the [.NET 8 Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/8.0). The plain ".NET Runtime" is enough.
+2. Download `RimLordsOnline_Server_v1.0.zip` from [Releases](../../releases/latest) and unzip it to a folder of its own, such as `C:\RimLordsServer`.
+3. Allow the port in Windows Firewall. Open PowerShell **as administrator** and run:
+
+   ```powershell
+   New-NetFirewallRule -DisplayName "RimLords Online Server" -Direction Inbound -Protocol TCP -LocalPort 7777 -Action Allow
+   ```
+4. Run `Start-Server.bat`. The first start creates `server_balance_config.json` with safe defaults.
+5. Wait for this line:
+
+   ```text
+   Server ready! Listening for players.
+   ```
+
+To stop the server, type `quit` in its window. Do not close the window with the X button, because `quit` saves everything first.
+
+**How big a server do I need?** In our load test with 100 simulated players and ten 6-player battles, the server used about 1.2 CPU cores at peak, 113 MB of memory and 36 Mbps of upload. Upload is usually the limit at home. Allow about 3 to 4 Mbps for each 6-player battle.
+
+## Let friends connect
+
+On the same home network, friends can use your PC's local address (`192.168.x.x`). From outside, use one of these:
+
+**Tailscale (no router setup, best for a group of friends)**
+
+1. You and your friends install [Tailscale](https://tailscale.com/) and join the same network, or you share your PC with them.
+2. Tell them your PC's Tailscale address (`100.x.y.z`) and port `7777`.
+
+**Port forwarding (best for a public server)**
+
+1. In your router's admin page, forward external **TCP 7777** to TCP 7777 on your PC.
+2. Tell players your public IP address or a dynamic DNS name.
+
+The server uses plain TCP, not HTTP, so a normal web tunnel such as the free Cloudflare Tunnel does not work without extra software on every player's PC.
+
+**What players do**
+
+1. Subscribe to the mod on the Workshop and start RimWorld **through Steam**.
+2. In the main menu, choose **War-Economy multiplayer**.
+3. Enter the server address and port, then **Connect**. There is no password: the server recognises the Steam account.
+
+If a player's mod list differs from the server's, the game shows the difference. It can subscribe to the missing Workshop mods, set the order and restart.
+
+## Create the world and become admin
+
+1. Start the server and connect once from the game yourself.
+2. Find your player ID in the server window. It looks like `STEAM_76561198…`.
+3. Type this in the server window:
+
+   ```text
+   admin STEAM_76561198XXXXXXXXX
+   ```
+4. Connect again. RimWorld's normal new-game screens open: scenario, storyteller and planet.
+5. Finish them. The server stores the world, and it also remembers your mod list. Everyone who joins later gets this world.
+
+Before you create the world, set up the mods you want, because players must use the same list. If you want DLC on your server, first set `AllowDlcInRequiredMods` to `true` in the settings. Every player then needs the same DLC. Our public server runs without DLC.
+
+## Settings
+
+Open `server_balance_config.json` in a text editor, change values, save, and restart the server. The server reads this file only when it starts. If a value is invalid, the window shows `[Config Warning]` and the default is used.
+
+These are the settings most hosts want. The [full list](docs/SETTINGS.md) has the rest (taxes, walls, roads, trade, titles).
+
+| Setting | Value in the download | Meaning |
+|---|---|---|
+| `ServerPort` | 7777 | TCP port to listen on |
+| `MaxConcurrentPlayers` | 100 | Players online at once (0 = no limit). Admins can always join. |
+| `SessionMaxParticipants` | 6 | Guests in one shared map, not counting the host |
+| `SteamOnlyLogin` | true | Only Steam accounts can join. **Keep it on.** |
+| `AutoAdminFirstPlayer` | false | Makes the first player who joins an admin. **Keep it off on a public server.** |
+| `AllowTestControl` | false | A back door for automated tests. **Never turn it on.** |
+| `AllowDlcInRequiredMods` | not in the file (off) | Lets the required mod list contain DLC |
+| `WorldTimeSpeed` | 3 | Speed of the world clock (caravans, taxes, events) |
+| `RequiredGameVersion` | "1.7" | RimWorld version players must have |
+
+Two more things people often look for:
+
+- **Settlements per player:** `MaxPlayerSettlements` in `server_game_settings.json` (default 1). Create the file if it is not there. Admins can also change it in the game.
+- **Port without editing files:** start the server with `WarEconomy.Server.exe --port=7788`.
+
+**Friends-only server:** there is no join password. Use Tailscale and do not forward the port. Then only people in your Tailscale network can reach the server.
+
+## Console commands
+
+Type these in the server window. Upper or lower case does not matter. `<…>` is required, `[…]` is optional.
+
+A `playerId` looks like `STEAM_76561198…`. You can see it in the server window when someone connects, and in `audit`. A player's faction ID is `FACTION_` followed by the player ID.
+
+**See what is going on**
+
+| Command | What it does |
+|---|---|
+| `status` | World time, speed, network state, number of bans |
+| `config` | Short summary of the main settings |
+| `settings` | Scenario, storyteller, difficulty, world seed, whether the world is locked |
+| `npc` | State of NPC settlements and factions |
+| `storyteller` | Which player's game currently runs world events |
+| `audit [category]` | Last 15 important events |
+
+**Manage players**
+
+| Command | What it does |
+|---|---|
+| `admin <playerId>` / `unadmin <playerId>` / `admins` | Add, remove, list admins |
+| `kick <playerId> [reason]` | Disconnect a player |
+| `ban <playerId> [reason]` / `unban <playerId>` / `bans` | Ban, unban, list bans |
+| `capexempt add <playerId or name>` | Let this player join even when the server is full |
+| `capexempt remove <playerId or name>` / `capexempt list` | Remove or list those players |
+| `steamtoken reset <playerId>` | Fix `STEAM_TOKEN_MISMATCH` after a player changes PC or reinstalls |
+
+**Manage the world**
+
+| Command | What it does |
+|---|---|
+| `relation <factionA> <factionB> <neutral\|friendly\|hostile\|ally>` | Set the relation between two factions |
+| `worldcond list` | List active planet-wide events |
+| `worldcond start <event> [days]` | Start one: `Eclipse`, `SolarFlare`, `Aurora`, `ToxicFallout`, `VolcanicWinter`, `PsychicDrone`, `PsychicSoothe` |
+| `worldcond end <eventId>` | End one (the ID is in the list) |
+| `settlement delete <settlementId>` | Delete a settlement. This cannot be undone. |
+| `roads` / `roads clear <playerId>` | Show player-built roads, or remove one player's roads |
+| `modfp` | Show the mod list and mod version the server requires |
+| `modfp reset` | Forget them and learn them again from the next admin who joins |
+
+**Discord radio**
+
+| Command | What it does |
+|---|---|
+| `radio` | Show the state of the Discord bot |
+| `radio mute <playerId>` / `radio unmute <playerId>` | Stop or allow a player's broadcasts |
+| `radio unlink <playerId>` | Remove a player's Discord link |
+
+**Stop the server**
+
+| Command | What it does |
+|---|---|
+| `quit` or `exit` | Save and stop safely |
+
+## Update the server or change the mod list
+
+The server only accepts players with the same mod version and the same mod list.
+
+1. Type `quit`.
+2. Back up the folder (see below).
+3. Unzip the new version over the old folder. Your settings and world are not in the zip, so they stay.
+4. Start the server and type `modfp reset`.
+5. Join **first** yourself, as an admin, with the updated mod and the new mod list. The server learns both from you.
+
+If you only change the mod list, do steps 4 and 5.
+
+## Back up and restore
+
+Stop the server with `quit`, then copy these from the server folder:
+
+| File or folder | Contents |
+|---|---|
+| `war_economy_foundation.db`, `war_economy_pipeline.db` (and files with the same name ending in `-wal` or `-shm`) | Players, factions, titles, diplomacy, settlements |
+| `session_ledger.json`, `session_ledger.json.bak` | Shared maps and where each colonist is |
+| `roads.json` | Roads and walls on the world map |
+| `snapshots/`, `blobs/` | Player saves and maps |
+| `server_balance_config.json`, `server_game_settings.json` | Your settings |
+
+Some of these appear only after they are first needed. To restore, stop the server, delete the current copies, put the backup in place and start again. To begin a new world, stop the server and move everything except the last row somewhere else.
+
+## Discord radio (optional)
+
+Players can build a radio in the game that is linked to a Discord channel.
+
+1. Create a bot in the [Discord Developer Portal](https://discord.com/developers/applications) and turn on **Message Content Intent**.
+2. Invite it with these permissions: View Channels, Send Messages, Read Message History, Add Reactions.
+3. Next to `WarEconomy.Server.exe`, create `discord_token.txt` that contains only the bot token. **Never share this file.**
+4. Fill in `DiscordGuildId` and `DiscordRadioChannelId` in `server_balance_config.json` and restart.
+5. In the game, a player gets a code from the faction window and types `/link <code>` in Discord.
+
+## Run on Linux
+
+We run our own server on Windows, so Linux gets less testing. Install the .NET 8 runtime and start the same download with:
+
+```bash
+dotnet WarEconomy.Server.dll --port=7777
+```
+
+Before the first start, copy `server_balance_config.template.json` to `server_balance_config.json`. Without it the server uses built-in defaults that are not meant for a public server: the first player becomes admin and Steam login is not enforced. Run it in `tmux` or `screen` so that you can type commands.
+
+## Troubleshooting
+
+| Problem | What to do |
+|---|---|
+| The window closes or says .NET is missing | Install the .NET 8 Runtime (x64) and start `Start-Server.bat` again |
+| Friends cannot connect, but you can | Check the firewall rule and the port forwarding. Forward **TCP**, not UDP. |
+| "Connect" says Steam is needed | Start RimWorld from Steam |
+| `STEAM_TOKEN_MISMATCH` | Type `steamtoken reset <playerId>` |
+| Everyone is refused after an update | Type `modfp reset`, then join first as admin |
+| `SERVER_FULL` | Raise `MaxConcurrentPlayers`, or use `capexempt add` |
+
+Still stuck? Ask on [Discord](https://discord.gg/dM9a7JYZWg) and include the last lines from the server window.
+
+## About
+
+- RimLords Online is developed with the help of AI (Claude).
+- It includes code adapted from the open-source [RimWorld Multiplayer mod](https://github.com/rwmt/Multiplayer) (MIT). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+- RimLords Online is a fan project and is not affiliated with Ludeon Studios.
+- Support the server: https://litt.ly/rimlord
