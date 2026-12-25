@@ -71,7 +71,7 @@ The server uses plain TCP, not HTTP, so a normal web tunnel such as the free Clo
 **What players do**
 
 1. Subscribe to the mod on the Workshop and start RimWorld **through Steam**.
-2. In the main menu, choose **War-Economy multiplayer**.
+2. In the main menu, choose **Join RimLords Online**.
 3. Enter the server address and port, then **Connect**. There is no password: the server recognises the Steam account.
 
 If a player's mod list differs from the server's, the game shows the difference. It can subscribe to the missing Workshop mods, set the order and restart.
