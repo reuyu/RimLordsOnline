@@ -4,7 +4,7 @@
 
 <h3 align="center">여러 플레이어가 계속 돌아가는 행성 하나를 함께 씁니다.</h3>
 
-<p align="center">내 정착지는 내 속도로 키우세요. 그러다 이웃을 찾아가 거래하고,<br>충성을 맹세하고, 땅을 빼앗을 수도 있습니다.</p>
+<p align="center">내 정착지는 내 속도로 키우세요. 그러다 이웃을 찾아가 거래하고, 충성을 맹세하고, 땅을 빼앗을 수도 있습니다.</p>
 
 <p align="center">
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470"><img alt="Steam Workshop" src="https://img.shields.io/badge/Steam_Workshop-Subscribe-9e2b26?style=for-the-badge&labelColor=1f2a33&logo=steam&logoColor=white"></a>

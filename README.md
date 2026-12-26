@@ -4,7 +4,7 @@
 
 <h3 align="center">Many players. One planet that keeps running.</h3>
 
-<p align="center">Build your own colony at your own speed. Then visit your neighbours, trade with them,<br>swear loyalty to them, or take their land.</p>
+<p align="center">Build your own colony at your own speed. Then visit your neighbours, trade with them, swear loyalty to them, or take their land.</p>
 
 <p align="center">
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470"><img alt="Steam Workshop" src="https://img.shields.io/badge/Steam_Workshop-Subscribe-9e2b26?style=for-the-badge&labelColor=1f2a33&logo=steam&logoColor=white"></a>
