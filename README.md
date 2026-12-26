@@ -55,7 +55,7 @@ This repository holds the **dedicated server** and its manual. The server is fre
 You need a Windows 10 or 11 PC (64-bit). The server does not start RimWorld, so it is light. You can play on the same PC.
 
 1. Install the [.NET 8 Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/8.0). The plain ".NET Runtime" is enough.
-2. Download `RimLordsOnline_Server_v1.0.zip` from [Releases](../../releases/latest) and unzip it to a folder of its own, such as `C:\RimLordsServer`.
+2. Download `RimLordsOnline_Server_v1.0.1.zip` from [Releases](../../releases/latest) and unzip it to a folder of its own, such as `C:\RimLordsServer`.
 3. Allow the port in Windows Firewall. Open PowerShell **as administrator** and run:
 
    ```powershell
@@ -112,6 +112,17 @@ If a player's mod list differs from the server's, the game shows the difference.
 
 > [!IMPORTANT]
 > Before you create the world, set up the mods you want, because players must use the same list. If you want DLC on your server, first set `AllowDlcInRequiredMods` to `true` in the settings. Every player then needs the same DLC. Our public server runs without DLC.
+
+## What your server shares about you
+
+> [!WARNING]
+> **Mod settings can be sent to every player.** To let everyone play with the same values, the server can store an admin's mod settings and send them to anyone who joins or tries to join. The game asks you first and shows which mods and exactly which values. Never share a mod that holds an API key or a password.
+
+- The window opens when you join as admin and the server has no shared settings yet. Nothing is ticked at first. **Do not share** is fine too: players then keep their own settings.
+- Mods that look like they hold a key or a password cannot be shared, but this check cannot catch every case. Use **View** to look for yourself.
+- `modfp` lists the mods whose settings are stored. `modfp exclude add <packageId>` leaves a mod out and deletes its stored settings. `modfp reset config` deletes all of them.
+- You can also list mods in `ModConfigExcludedPackageIds` in `server_balance_config.json`.
+- If a key was ever stored, replace it. Older versions (before 1.0.1) stored and sent an admin's mod settings without asking.
 
 ## Settings
 
@@ -179,6 +190,8 @@ A `playerId` looks like `STEAM_76561198…`. You can see it in the server window
 | `roads` / `roads clear <playerId>` | Show player-built roads, or remove one player's roads |
 | `modfp` | Show the mod list and mod version the server requires |
 | `modfp reset` | Forget them and learn them again from the next admin who joins |
+| `modfp reset config` | Delete only the shared mod settings. The next admin who joins is asked again. |
+| `modfp exclude add <packageId>` / `modfp exclude remove <packageId>` | Never share this mod's settings, or allow it again |
 
 ### Discord radio
 
@@ -242,7 +255,7 @@ dotnet WarEconomy.Server.dll --port=7777
 ```
 
 > [!WARNING]
-> Before the first start, copy `server_balance_config.template.json` to `server_balance_config.json`. Without it the server uses built-in defaults that are not meant for a public server: the first player becomes admin and Steam login is not enforced. Run it in `tmux` or `screen` so that you can type commands.
+> Before the first start, copy `server_balance_config.template.json` to `server_balance_config.json` to get the recommended values. Run it in `tmux` or `screen` so that you can type commands.
 
 ## Troubleshooting
 

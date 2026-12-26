@@ -11,9 +11,9 @@ Both files are in the server folder. Restart the server after a change. Settings
 | Setting | Default | In the download | Meaning |
 |---|---|---|---|
 | `ServerPort` | 7777 | 7777 | TCP port. Order: `--port=N`, environment variable `WE_SERVER_PORT`, this value. |
-| `SteamOnlyLogin` | false | true | Only Steam accounts can join. The server gives each account a token on first join, which blocks impersonation. |
+| `SteamOnlyLogin` | true | true | Only Steam accounts can join. The server gives each account a token on first join, which blocks impersonation. |
 | `AllowTestControl` | false | false | Back door for automated tests. Never turn it on. The environment variable `WE_ALLOW_TEST_CONTROL=1` also turns it on. |
-| `AutoAdminFirstPlayer` | true | false | Makes the first player an admin. Keep it off on a public server. |
+| `AutoAdminFirstPlayer` | false | false | Makes the first player an admin. Keep it off on a public server. |
 | `MaxConcurrentPlayers` | 100 | 100 | Players online at once (0 = no limit). Others get `SERVER_FULL`. Admins and `capexempt` players can always join. |
 | `MaxConnections` | 200 | 200 | TCP connections in total, including ones that have not logged in yet |
 | `MaxPendingConnections` | 64 | 64 | Connections that have not logged in yet |
@@ -21,7 +21,7 @@ Both files are in the server folder. Restart the server after a change. Settings
 | `HandshakeTimeoutSeconds` | 15 | 30 | Time a new connection has to log in |
 | `RequiredGameVersion` | "1.7" | "1.7" | RimWorld version. Empty = no check. |
 | `AllowDlcInRequiredMods` | false | not set | Lets the required mod list contain DLC. Turn it on before you create the world. |
-| `ModConfigExcludedPackageIds` | empty | not set | Mods (by packageId) whose settings are not matched with the server. Empty = a built-in list, mostly interface mods. |
+| `ModConfigExcludedPackageIds` | empty | not set | Mods (by packageId) whose settings are never stored or shared, for example `["some.mod", "other.mod"]`. They are added to a built-in list of interface mods and mods that hold keys. Stored settings of these mods are deleted at the next start. |
 | `WorldHostAccountId`, `WorldHostSecret` | empty | not set | Account for a special world-host client. Leave empty. |
 
 ### Time

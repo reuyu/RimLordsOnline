@@ -13,9 +13,9 @@ JSON 한 덩어리다. 적지 않은 항목은 기본값을 쓴다. 이름은 �
 | 항목 | 기본값 | 배포 템플릿 | 뜻 |
 |---|---|---|---|
 | `ServerPort` | 7777 | 7777 | 듣는 TCP 포트. 순서: `--port=N`, 환경 변수 `WE_SERVER_PORT`, 이 값. |
-| `SteamOnlyLogin` | false | true | 켜면 일반 접속은 Steam만 받는다. 첫 접속 때 서버가 발급한 토큰으로 사칭을 막는다. |
+| `SteamOnlyLogin` | true | true | 켜면 일반 접속은 Steam만 받는다. 첫 접속 때 서버가 발급한 토큰으로 사칭을 막는다. |
 | `AllowTestControl` | false | false | 자동 시험용 통로. 절대 켜지 않는다. 환경 변수 `WE_ALLOW_TEST_CONTROL=1`도 이것을 켠다. |
-| `AutoAdminFirstPlayer` | true | false | 처음 인증된 플레이어를 어드민으로 만든다. 공개 서버는 끄고 콘솔 `admin`으로 지정한다. |
+| `AutoAdminFirstPlayer` | false | false | 처음 인증된 플레이어를 어드민으로 만든다. 공개 서버는 끄고 콘솔 `admin`으로 지정한다. |
 | `MaxConcurrentPlayers` | 100 | 100 | 동시 접속 플레이어 상한(0 = 무제한). 넘으면 `SERVER_FULL`로 거부한다. 어드민과 `capexempt` 예외자는 상한과 관계없이 들어온다. |
 | `MaxConnections` | 200 | 200 | 인증 전 연결까지 센 TCP 연결 상한. 넘으면 새 연결을 바로 닫는다. |
 | `MaxPendingConnections` | 64 | 64 | 인증 전 연결 전체 상한. |
@@ -23,7 +23,7 @@ JSON 한 덩어리다. 적지 않은 항목은 기본값을 쓴다. 이름은 �
 | `HandshakeTimeoutSeconds` | 15 | 30 | 연결 뒤 이 시간 안에 인증하지 못하면 끊는다. |
 | `RequiredGameVersion` | "1.7" | "1.7" | 클라이언트 RimWorld 버전(major.minor). 비우면 검사하지 않는다. |
 | `AllowDlcInRequiredMods` | false | 없음 | 요구 모드 목록에 DLC를 넣을 수 있게 한다. DLC를 쓰는 서버는 월드를 만들기 전에 켠다. |
-| `ModConfigExcludedPackageIds` | 빈 목록 | 없음 | 서버와 설정을 맞추지 않을 모드의 packageId 목록. 비우면 화면·개인 설정 모드 위주의 기본 목록을 쓴다. |
+| `ModConfigExcludedPackageIds` | 빈 목록 | 없음 | 설정을 저장하거나 공유하지 않을 모드의 packageId 목록. 예: `["some.mod", "other.mod"]`. 화면 모드와 키를 저장하는 모드가 든 기본 목록에 더해진다. 이미 저장된 설정은 다음에 켤 때 지운다. |
 | `WorldHostAccountId`, `WorldHostSecret` | 빈 값 | 없음 | 월드 호스트 클라이언트용 계정. 비우면 월드 호스트를 받지 않는다. 일반 운영에서는 비워 둔다. |
 
 ### 시간

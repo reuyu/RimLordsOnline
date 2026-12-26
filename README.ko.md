@@ -55,7 +55,7 @@
 윈도우 10이나 11(64비트) PC가 필요합니다. 서버는 림월드를 띄우지 않아서 가볍습니다. 같은 PC에서 게임을 해도 됩니다.
 
 1. [.NET 8 Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/8.0)을 설치합니다. 그냥 ".NET Runtime"이면 됩니다.
-2. [Releases](../../releases/latest)에서 `RimLordsOnline_Server_v1.0.zip`을 받아 `C:\RimLordsServer`처럼 따로 만든 폴더에 풉니다.
+2. [Releases](../../releases/latest)에서 `RimLordsOnline_Server_v1.0.1.zip`을 받아 `C:\RimLordsServer`처럼 따로 만든 폴더에 풉니다.
 3. 윈도우 방화벽에서 포트를 엽니다. PowerShell을 **관리자 권한**으로 열고 실행합니다.
 
    ```powershell
@@ -112,6 +112,17 @@
 
 > [!IMPORTANT]
 > 플레이어는 모두 같은 모드 목록을 써야 하니, 월드를 만들기 전에 쓸 모드를 먼저 정하세요. DLC를 쓰는 서버로 열려면 먼저 설정에서 `AllowDlcInRequiredMods`를 `true`로 바꿉니다. 그러면 모든 플레이어에게 같은 DLC가 있어야 합니다. 공개 서버는 DLC 없이 운영합니다.
+
+## 내 서버가 나에 대해 공유하는 것
+
+> [!WARNING]
+> **모드 설정은 모든 플레이어에게 전달될 수 있습니다.** 모두 같은 값으로 플레이하도록, 서버는 어드민의 모드 설정을 저장해 두고 접속하거나 접속을 시도하는 사람에게 보낼 수 있습니다. 그 전에 게임이 먼저 묻고, 어떤 모드의 어떤 값이 전송되는지 보여 줍니다. API 키나 비밀번호가 든 모드는 절대 공유하지 마세요.
+
+- 서버에 공유된 설정이 없을 때 어드민으로 접속하면 확인 창이 열립니다. 처음에는 아무것도 체크되어 있지 않습니다. **공유 안 함**을 골라도 됩니다. 그러면 플레이어는 각자 자기 설정을 씁니다.
+- 키나 비밀번호가 든 것으로 보이는 모드는 공유할 수 없습니다. 다만 모두 걸러 내지는 못하니 **보기**로 직접 확인하세요.
+- `modfp`를 입력하면 설정이 저장된 모드가 나옵니다. `modfp exclude add <packageId>`는 그 모드를 빼고 저장된 설정도 지웁니다. `modfp reset config`는 모두 지웁니다.
+- `server_balance_config.json`의 `ModConfigExcludedPackageIds`에 모드를 적어 둘 수도 있습니다.
+- 키가 한 번이라도 저장됐다면 새 키로 바꾸세요. 1.0.1 이전 버전은 묻지 않고 어드민의 모드 설정을 저장하고 보냈습니다.
 
 ## 설정
 
@@ -179,6 +190,8 @@
 | `roads` / `roads clear <playerId>` | 플레이어가 놓은 도로 보기, 한 사람의 도로 지우기 |
 | `modfp` | 서버가 요구하는 모드 목록과 모드 버전 보기 |
 | `modfp reset` | 그 값을 지우고, 다음에 접속하는 어드민에게서 다시 배우기 |
+| `modfp reset config` | 공유된 모드 설정만 지우기. 다음에 접속하는 어드민에게 다시 묻습니다. |
+| `modfp exclude add <packageId>` / `modfp exclude remove <packageId>` | 이 모드의 설정은 공유하지 않기, 다시 허용하기 |
 
 ### 디스코드 라디오
 
@@ -242,7 +255,7 @@ dotnet WarEconomy.Server.dll --port=7777
 ```
 
 > [!WARNING]
-> 처음 켜기 전에 `server_balance_config.template.json`을 `server_balance_config.json`으로 복사하세요. 이 파일이 없으면 공개 서버에 맞지 않는 내장 기본값을 씁니다. 처음 접속한 사람이 어드민이 되고, 스팀 접속만 받는 제한도 꺼집니다. 명령을 입력할 수 있도록 `tmux`나 `screen` 안에서 켜세요.
+> 처음 켜기 전에 `server_balance_config.template.json`을 `server_balance_config.json`으로 복사하면 권장값으로 시작합니다. 명령을 입력할 수 있도록 `tmux`나 `screen` 안에서 켜세요.
 
 ## 문제 해결
 
