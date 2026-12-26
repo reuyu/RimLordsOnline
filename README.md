@@ -1,34 +1,54 @@
-![RimLords Online](media/banner/en_top.png)
+<p align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470"><img src="media/page/en_top.png" alt="RimLords Online" width="100%"></a></p>
 
-**English** | [한국어](README.ko.md)
+<p align="center"><b>English</b> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
 
-RimLords Online puts many RimWorld players on one planet that keeps running. You play your own colony at your own speed, and you can visit, trade with, serve, or conquer the colonies of other players.
+<h3 align="center">Many players. One planet that keeps running.</h3>
 
-This repository holds the **dedicated server** and its manual. The mod itself is on the Steam Workshop.
+<p align="center">Build your own colony at your own speed. Then visit your neighbours, trade with them,<br>swear loyalty to them, or take their land.</p>
 
-| | |
-|---|---|
-| Mod (Steam Workshop) | https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470 |
-| Server download | [Releases](../../releases/latest) |
-| Discord | https://discord.gg/dM9a7JYZWg |
-| Public server | `161.33.159.155`, port `7777` |
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470"><img alt="Steam Workshop" src="https://img.shields.io/badge/Steam_Workshop-Subscribe-9e2b26?style=for-the-badge&labelColor=1f2a33&logo=steam&logoColor=white"></a>
+  <a href="../../releases/latest"><img alt="Server download" src="https://img.shields.io/badge/Server-Download-466585?style=for-the-badge&labelColor=1f2a33&logo=github&logoColor=white"></a>
+  <a href="https://discord.gg/dM9a7JYZWg"><img alt="Discord" src="https://img.shields.io/badge/Discord-Join-c99d3f?style=for-the-badge&labelColor=1f2a33&logo=discord&logoColor=white"></a>
+</p>
 
-![Two players build one colony together](media/en/1_coop.gif)
+<img src="media/page/en_features.png" alt="What you can do" width="100%">
 
-![Raid another player, then occupy or destroy the colony](media/en/2_raid.gif)
+<table>
+<tr>
+<td width="50%" valign="top"><b>Play in the same colony</b><br>Visit another player and see the same map live. Plan, build, fight and chat together.<br><br><img src="media/en/1_coop.gif" alt="Play in the same colony" width="100%"></td>
+<td width="50%" valign="top"><b>Raid and conquer</b><br>Fight another player's colonists. If you win, occupy the colony or turn it into ruins.<br><br><img src="media/en/2_raid.gif" alt="Raid and conquer" width="100%"></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Lords and vassals</b><br>Give titles to the players in your realm and collect taxes from them.<br><br><img src="media/en/3_vassal.gif" alt="Lords and vassals" width="100%"></td>
+<td width="50%" valign="top"><b>Borders, walls and gates</b><br>Your land has a border on the world map. Wall it off, and let your own caravans through the gates.<br><br><img src="media/en/4_walls.gif" alt="Borders, walls and gates" width="100%"></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Trade with real people</b><br>Put your offer on the table, chat, and close the deal when both sides accept.<br><br><img src="media/en/5_trade.gif" alt="Trade with real people" width="100%"></td>
+<td width="50%" valign="top"><b>And also</b><ul><li><b>Your own speed:</b> pause or fast-forward your colony without slowing anyone else down.</li><li><b>Scouting and ambush:</b> caravans see only as far as their best shooter can.</li><li><b>Offline shops:</b> leave goods for sale while you are away.</li><li><b>Messages:</b> speech bubbles, carrier pigeons, the comms console, and a radio linked to Discord.</li><li><b>Roads:</b> build them across the world map.</li></ul></td>
+</tr>
+</table>
 
-## Contents
+<img src="media/page/en_join.png" alt="How to join" width="100%">
 
-- [Open a server in five steps](#open-a-server-in-five-steps)
-- [Let friends connect](#let-friends-connect)
-- [Create the world and become admin](#create-the-world-and-become-admin)
-- [Settings](#settings)
-- [Console commands](#console-commands)
-- [Update the server or change the mod list](#update-the-server-or-change-the-mod-list)
-- [Back up and restore](#back-up-and-restore)
-- [Discord radio (optional)](#discord-radio-optional)
-- [Run on Linux](#run-on-linux)
-- [Troubleshooting](#troubleshooting)
+Our public server is open to everyone.
+
+| Address | Port | RimWorld | DLC |
+|:---:|:---:|:---:|:---:|
+| **`161.33.159.155`** | **`7777`** | 1.7 | All turned off |
+
+1. Subscribe to [RimLords Online](https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470) and [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) on the Steam Workshop.
+2. Start RimWorld **through Steam** and choose **Join RimLords Online** in the main menu.
+3. Enter the address and port, then **Connect**. You log in with your Steam account, so there is no password.
+
+> [!TIP]
+> If your mod list differs from the server's, a window shows what is different. It can subscribe to the missing mods, set the order and restart for you. Your old mod list is saved.
+
+<img src="media/page/en_server.png" alt="Host your own server" width="100%">
+
+This repository holds the **dedicated server** and its manual. The server is free and runs on an ordinary Windows PC.
+
+**Manual:** [Open a server in five steps](#open-a-server-in-five-steps) · [Let friends connect](#let-friends-connect) · [Create the world and become admin](#create-the-world-and-become-admin) · [Settings](#settings) · [Console commands](#console-commands) · [Update the server or change the mod list](#update-the-server-or-change-the-mod-list) · [Back up and restore](#back-up-and-restore) · [Discord radio (optional)](#discord-radio-optional) · [Run on Linux](#run-on-linux) · [Troubleshooting](#troubleshooting)
 
 ## Open a server in five steps
 
@@ -48,27 +68,29 @@ You need a Windows 10 or 11 PC (64-bit). The server does not start RimWorld, so 
    Server ready! Listening for players.
    ```
 
-To stop the server, type `quit` in its window. Do not close the window with the X button, because `quit` saves everything first.
+> [!IMPORTANT]
+> To stop the server, type `quit` in its window. Do not close the window with the X button, because `quit` saves everything first.
 
-**How big a server do I need?** In our load test with 100 simulated players and ten 6-player battles, the server used about 1.2 CPU cores at peak, 113 MB of memory and 36 Mbps of upload. Upload is usually the limit at home. Allow about 3 to 4 Mbps for each 6-player battle.
+> [!NOTE]
+> **How big a server do I need?** In our load test with 100 simulated players and ten 6-player battles, the server used about 1.2 CPU cores at peak, 113 MB of memory and 36 Mbps of upload. Upload is usually the limit at home. Allow about 3 to 4 Mbps for each 6-player battle.
 
 ## Let friends connect
 
 On the same home network, friends can use your PC's local address (`192.168.x.x`). From outside, use one of these:
 
-**Tailscale (no router setup, best for a group of friends)**
+### Tailscale (no router setup, best for a group of friends)
 
 1. You and your friends install [Tailscale](https://tailscale.com/) and join the same network, or you share your PC with them.
 2. Tell them your PC's Tailscale address (`100.x.y.z`) and port `7777`.
 
-**Port forwarding (best for a public server)**
+### Port forwarding (best for a public server)
 
 1. In your router's admin page, forward external **TCP 7777** to TCP 7777 on your PC.
 2. Tell players your public IP address or a dynamic DNS name.
 
 The server uses plain TCP, not HTTP, so a normal web tunnel such as the free Cloudflare Tunnel does not work without extra software on every player's PC.
 
-**What players do**
+### What players do
 
 1. Subscribe to the mod on the Workshop and start RimWorld **through Steam**.
 2. In the main menu, choose **Join RimLords Online**.
@@ -88,7 +110,8 @@ If a player's mod list differs from the server's, the game shows the difference.
 4. Connect again. RimWorld's normal new-game screens open: scenario, storyteller and planet.
 5. Finish them. The server stores the world, and it also remembers your mod list. Everyone who joins later gets this world.
 
-Before you create the world, set up the mods you want, because players must use the same list. If you want DLC on your server, first set `AllowDlcInRequiredMods` to `true` in the settings. Every player then needs the same DLC. Our public server runs without DLC.
+> [!IMPORTANT]
+> Before you create the world, set up the mods you want, because players must use the same list. If you want DLC on your server, first set `AllowDlcInRequiredMods` to `true` in the settings. Every player then needs the same DLC. Our public server runs without DLC.
 
 ## Settings
 
@@ -113,7 +136,8 @@ Two more things people often look for:
 - **Settlements per player:** `MaxPlayerSettlements` in `server_game_settings.json` (default 1). Create the file if it is not there. Admins can also change it in the game.
 - **Port without editing files:** start the server with `WarEconomy.Server.exe --port=7788`.
 
-**Friends-only server:** there is no join password. Use Tailscale and do not forward the port. Then only people in your Tailscale network can reach the server.
+> [!TIP]
+> **Friends-only server:** there is no join password. Use Tailscale and do not forward the port. Then only people in your Tailscale network can reach the server.
 
 ## Console commands
 
@@ -121,7 +145,7 @@ Type these in the server window. Upper or lower case does not matter. `<…>` is
 
 A `playerId` looks like `STEAM_76561198…`. You can see it in the server window when someone connects, and in `audit`. A player's faction ID is `FACTION_` followed by the player ID.
 
-**See what is going on**
+### See what is going on
 
 | Command | What it does |
 |---|---|
@@ -132,7 +156,7 @@ A `playerId` looks like `STEAM_76561198…`. You can see it in the server window
 | `storyteller` | Which player's game currently runs world events |
 | `audit [category]` | Last 15 important events |
 
-**Manage players**
+### Manage players
 
 | Command | What it does |
 |---|---|
@@ -143,7 +167,7 @@ A `playerId` looks like `STEAM_76561198…`. You can see it in the server window
 | `capexempt remove <playerId or name>` / `capexempt list` | Remove or list those players |
 | `steamtoken reset <playerId>` | Fix `STEAM_TOKEN_MISMATCH` after a player changes PC or reinstalls |
 
-**Manage the world**
+### Manage the world
 
 | Command | What it does |
 |---|---|
@@ -156,7 +180,7 @@ A `playerId` looks like `STEAM_76561198…`. You can see it in the server window
 | `modfp` | Show the mod list and mod version the server requires |
 | `modfp reset` | Forget them and learn them again from the next admin who joins |
 
-**Discord radio**
+### Discord radio
 
 | Command | What it does |
 |---|---|
@@ -164,7 +188,7 @@ A `playerId` looks like `STEAM_76561198…`. You can see it in the server window
 | `radio mute <playerId>` / `radio unmute <playerId>` | Stop or allow a player's broadcasts |
 | `radio unlink <playerId>` | Remove a player's Discord link |
 
-**Stop the server**
+### Stop the server
 
 | Command | What it does |
 |---|---|
@@ -202,9 +226,12 @@ Players can build a radio in the game that is linked to a Discord channel.
 
 1. Create a bot in the [Discord Developer Portal](https://discord.com/developers/applications) and turn on **Message Content Intent**.
 2. Invite it with these permissions: View Channels, Send Messages, Read Message History, Add Reactions.
-3. Next to `WarEconomy.Server.exe`, create `discord_token.txt` that contains only the bot token. **Never share this file.**
+3. Next to `WarEconomy.Server.exe`, create `discord_token.txt` that contains only the bot token.
 4. Fill in `DiscordGuildId` and `DiscordRadioChannelId` in `server_balance_config.json` and restart.
 5. In the game, a player gets a code from the faction window and types `/link <code>` in Discord.
+
+> [!CAUTION]
+> Never share `discord_token.txt`. Anyone who has the token controls your bot.
 
 ## Run on Linux
 
@@ -214,7 +241,8 @@ We run our own server on Windows, so Linux gets less testing. Install the .NET 8
 dotnet WarEconomy.Server.dll --port=7777
 ```
 
-Before the first start, copy `server_balance_config.template.json` to `server_balance_config.json`. Without it the server uses built-in defaults that are not meant for a public server: the first player becomes admin and Steam login is not enforced. Run it in `tmux` or `screen` so that you can type commands.
+> [!WARNING]
+> Before the first start, copy `server_balance_config.template.json` to `server_balance_config.json`. Without it the server uses built-in defaults that are not meant for a public server: the first player becomes admin and Steam login is not enforced. Run it in `tmux` or `screen` so that you can type commands.
 
 ## Troubleshooting
 
@@ -229,9 +257,14 @@ Before the first start, copy `server_balance_config.template.json` to `server_ba
 
 Still stuck? Ask on [Discord](https://discord.gg/dM9a7JYZWg) and include the last lines from the server window.
 
+<img src="media/page/en_links.png" alt="Community and support" width="100%">
+
+- [**Discord**](https://discord.gg/dM9a7JYZWg): find neighbours, ask questions, report bugs
+- [**Steam Workshop**](https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470): the mod itself
+- [**Support the server**](https://litt.ly/rimlord)
+
 ## About
 
 - RimLords Online is developed with the help of AI (Claude).
 - It includes code adapted from the open-source [RimWorld Multiplayer mod](https://github.com/rwmt/Multiplayer) (MIT). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - RimLords Online is a fan project and is not affiliated with Ludeon Studios.
-- Support the server: https://litt.ly/rimlord

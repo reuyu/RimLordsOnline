@@ -1,34 +1,54 @@
-![RimLords Online](media/banner/ko_top.png)
+<p align="center"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470"><img src="media/page/ko_top.png" alt="RimLords Online" width="100%"></a></p>
 
-[English](README.md) | **한국어**
+<p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <b>한국어</b></p>
 
-RimLords Online은 여러 림월드 플레이어가 계속 돌아가는 행성 하나를 함께 쓰는 모드입니다. 내 정착지는 내 속도로 플레이하면서, 다른 플레이어의 정착지를 방문하고 거래하고 섬기거나 정복할 수 있습니다.
+<h3 align="center">여러 플레이어가 계속 돌아가는 행성 하나를 함께 씁니다.</h3>
 
-이 저장소에는 **전용 서버**와 설명서가 있습니다. 모드는 스팀 창작마당에 있습니다.
+<p align="center">내 정착지는 내 속도로 키우세요. 그러다 이웃을 찾아가 거래하고,<br>충성을 맹세하고, 땅을 빼앗을 수도 있습니다.</p>
 
-| | |
-|---|---|
-| 모드 (스팀 창작마당) | https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470 |
-| 서버 내려받기 | [Releases](../../releases/latest) |
-| 디스코드 | https://discord.gg/dM9a7JYZWg |
-| 공개 서버 | `161.33.159.155`, 포트 `7777` |
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470"><img alt="Steam Workshop" src="https://img.shields.io/badge/Steam_Workshop-Subscribe-9e2b26?style=for-the-badge&labelColor=1f2a33&logo=steam&logoColor=white"></a>
+  <a href="../../releases/latest"><img alt="Server download" src="https://img.shields.io/badge/Server-Download-466585?style=for-the-badge&labelColor=1f2a33&logo=github&logoColor=white"></a>
+  <a href="https://discord.gg/dM9a7JYZWg"><img alt="Discord" src="https://img.shields.io/badge/Discord-Join-c99d3f?style=for-the-badge&labelColor=1f2a33&logo=discord&logoColor=white"></a>
+</p>
 
-![두 플레이어가 한 정착지를 함께 짓는 모습](media/ko/1_coop.gif)
+<img src="media/page/ko_features.png" alt="이런 걸 할 수 있습니다" width="100%">
 
-![다른 플레이어를 습격한 뒤 점령할지 파괴할지 고르는 모습](media/ko/2_raid.gif)
+<table>
+<tr>
+<td width="50%" valign="top"><b>한 정착지에서 같이 놀기</b><br>다른 플레이어를 찾아가 같은 맵을 실시간으로 봅니다. 함께 설계하고, 짓고, 싸우고, 채팅합니다.<br><br><img src="media/ko/1_coop.gif" alt="한 정착지에서 같이 놀기" width="100%"></td>
+<td width="50%" valign="top"><b>습격과 정복</b><br>다른 플레이어의 정착민과 싸웁니다. 이기면 정착지를 점령할지, 폐허로 만들지 고릅니다.<br><br><img src="media/ko/2_raid.gif" alt="습격과 정복" width="100%"></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>영주와 봉신</b><br>내 세력의 플레이어에게 작위를 내리고 세금을 걷습니다.<br><br><img src="media/ko/3_vassal.gif" alt="영주와 봉신" width="100%"></td>
+<td width="50%" valign="top"><b>국경, 성벽, 성문</b><br>월드맵에 내 영토의 국경이 있습니다. 성벽으로 막고, 성문으로는 내 상단만 지나가게 하세요.<br><br><img src="media/ko/4_walls.gif" alt="국경, 성벽, 성문" width="100%"></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>사람과 하는 거래</b><br>물건을 올려놓고 채팅으로 흥정하다가, 둘 다 수락하면 거래가 끝납니다.<br><br><img src="media/ko/5_trade.gif" alt="사람과 하는 거래" width="100%"></td>
+<td width="50%" valign="top"><b>이런 것도 있습니다</b><ul><li><b>정착지마다 다른 배속:</b> 내 정착지를 멈추거나 빨리 돌려도 다른 사람은 느려지지 않습니다.</li><li><b>정찰과 매복:</b> 상단은 가장 총을 잘 쏘는 사람의 실력만큼만 멀리 봅니다.</li><li><b>오프라인 판매:</b> 접속하지 않은 동안 팔 물건을 내놓을 수 있습니다.</li><li><b>연락:</b> 말풍선 채팅, 전서구, 통신 콘솔, 디스코드와 이어진 라디오가 있습니다.</li><li><b>도로:</b> 월드맵에 도로를 놓을 수 있습니다.</li></ul></td>
+</tr>
+</table>
 
-## 목차
+<img src="media/page/ko_join.png" alt="참가 방법" width="100%">
 
-- [다섯 단계로 서버 열기](#다섯-단계로-서버-열기)
-- [친구가 접속하게 하기](#친구가-접속하게-하기)
-- [월드 만들고 어드민 되기](#월드-만들고-어드민-되기)
-- [설정](#설정)
-- [콘솔 명령어](#콘솔-명령어)
-- [서버 업데이트와 모드 목록 바꾸기](#서버-업데이트와-모드-목록-바꾸기)
-- [백업과 복구](#백업과-복구)
-- [디스코드 라디오 (선택)](#디스코드-라디오-선택)
-- [리눅스에서 돌리기](#리눅스에서-돌리기)
-- [문제 해결](#문제-해결)
+누구나 들어올 수 있는 공개 서버가 있습니다.
+
+| 주소 | 포트 | 림월드 | DLC |
+|:---:|:---:|:---:|:---:|
+| **`161.33.159.155`** | **`7777`** | 1.7 | 모두 끄기 |
+
+1. 스팀 창작마당에서 [RimLords Online](https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470)과 [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077)를 구독합니다.
+2. **스팀으로** 림월드를 켜고 주 메뉴에서 **RimLords Online 접속**을 누릅니다.
+3. 주소와 포트를 넣고 **서버 접속**을 누릅니다. 스팀 계정으로 들어가므로 비밀번호는 없습니다.
+
+> [!TIP]
+> 모드 목록이 서버와 다르면 무엇이 다른지 창에 나옵니다. 그 창에서 없는 모드를 구독하고, 순서를 맞추고, 게임을 다시 켤 수 있습니다. 원래 쓰던 모드 목록은 저장됩니다.
+
+<img src="media/page/ko_server.png" alt="내 서버 열기" width="100%">
+
+이 저장소에는 **전용 서버**와 설명서가 있습니다. 서버는 무료이고 평범한 윈도우 PC에서 돌아갑니다.
+
+**설명서:** [다섯 단계로 서버 열기](#다섯-단계로-서버-열기) · [친구가 접속하게 하기](#친구가-접속하게-하기) · [월드 만들고 어드민 되기](#월드-만들고-어드민-되기) · [설정](#설정) · [콘솔 명령어](#콘솔-명령어) · [서버 업데이트와 모드 목록 바꾸기](#서버-업데이트와-모드-목록-바꾸기) · [백업과 복구](#백업과-복구) · [디스코드 라디오 (선택)](#디스코드-라디오-선택) · [리눅스에서 돌리기](#리눅스에서-돌리기) · [문제 해결](#문제-해결)
 
 ## 다섯 단계로 서버 열기
 
@@ -48,27 +68,29 @@ RimLords Online은 여러 림월드 플레이어가 계속 돌아가는 행성 �
    Server ready! Listening for players.
    ```
 
-서버를 끌 때는 서버 창에 `quit`을 입력합니다. `quit`은 저장을 마치고 끄므로, 창을 X로 닫지 마세요.
+> [!IMPORTANT]
+> 서버를 끌 때는 서버 창에 `quit`을 입력합니다. `quit`은 저장을 마치고 끄므로, 창을 X로 닫지 마세요.
 
-**어느 정도 사양이 필요한가요?** 가상 플레이어 100명과 6인 전투 10개로 부하 시험을 했을 때 서버는 최대 CPU 1.2코어, 메모리 113 MB, 업로드 36 Mbps를 썼습니다. 집에서는 보통 업로드 속도가 한계입니다. 6인 전투 하나에 3~4 Mbps쯤 잡으세요.
+> [!NOTE]
+> **어느 정도 사양이 필요한가요?** 가상 플레이어 100명과 6인 전투 10개로 부하 시험을 했을 때 서버는 최대 CPU 1.2코어, 메모리 113 MB, 업로드 36 Mbps를 썼습니다. 집에서는 보통 업로드 속도가 한계입니다. 6인 전투 하나에 3~4 Mbps쯤 잡으세요.
 
 ## 친구가 접속하게 하기
 
 같은 집 네트워크에서는 PC의 내부 주소(`192.168.x.x`)로 접속하면 됩니다. 밖에서 접속하려면 둘 중 하나를 씁니다.
 
-**Tailscale (공유기 설정 없음, 친구끼리 할 때 추천)**
+### Tailscale (공유기 설정 없음, 친구끼리 할 때 추천)
 
 1. 나와 친구가 [Tailscale](https://tailscale.com/)을 설치하고 같은 네트워크에 들어갑니다. 내 PC만 친구에게 공유해도 됩니다.
 2. 내 PC의 Tailscale 주소(`100.x.y.z`)와 포트 `7777`을 알려 줍니다.
 
-**포트포워딩 (공개 서버일 때 추천)**
+### 포트포워딩 (공개 서버일 때 추천)
 
 1. 공유기 관리 페이지에서 외부 **TCP 7777**을 내 PC의 TCP 7777로 연결합니다.
 2. 공인 IP나 DDNS 주소를 플레이어에게 알려 줍니다.
 
 서버는 HTTP가 아니라 일반 TCP를 씁니다. 그래서 무료 Cloudflare Tunnel 같은 웹 터널은 모든 플레이어가 프로그램을 따로 설치하지 않는 한 쓸 수 없습니다.
 
-**플레이어가 할 일**
+### 플레이어가 할 일
 
 1. 창작마당에서 모드를 구독하고 **스팀으로** 림월드를 켭니다.
 2. 주 메뉴에서 **RimLords Online 접속**을 누릅니다.
@@ -88,7 +110,8 @@ RimLords Online은 여러 림월드 플레이어가 계속 돌아가는 행성 �
 4. 다시 접속합니다. 림월드의 새 게임 화면(시나리오, 이야기꾼, 행성)이 열립니다.
 5. 끝까지 진행하면 서버가 월드를 저장하고 내 모드 목록도 기억합니다. 나중에 들어오는 사람은 모두 이 월드에서 시작합니다.
 
-플레이어는 모두 같은 모드 목록을 써야 하니, 월드를 만들기 전에 쓸 모드를 먼저 정하세요. DLC를 쓰는 서버로 열려면 먼저 설정에서 `AllowDlcInRequiredMods`를 `true`로 바꿉니다. 그러면 모든 플레이어에게 같은 DLC가 있어야 합니다. 공개 서버는 DLC 없이 운영합니다.
+> [!IMPORTANT]
+> 플레이어는 모두 같은 모드 목록을 써야 하니, 월드를 만들기 전에 쓸 모드를 먼저 정하세요. DLC를 쓰는 서버로 열려면 먼저 설정에서 `AllowDlcInRequiredMods`를 `true`로 바꿉니다. 그러면 모든 플레이어에게 같은 DLC가 있어야 합니다. 공개 서버는 DLC 없이 운영합니다.
 
 ## 설정
 
@@ -113,7 +136,8 @@ RimLords Online은 여러 림월드 플레이어가 계속 돌아가는 행성 �
 - **한 사람당 정착지 수:** `server_game_settings.json`의 `MaxPlayerSettlements`입니다(기본 1). 파일이 없으면 새로 만드세요. 어드민이 게임 안에서도 바꿀 수 있습니다.
 - **파일을 고치지 않고 포트 바꾸기:** `WarEconomy.Server.exe --port=7788`로 켭니다.
 
-**친구끼리만 쓰는 서버:** 접속 비밀번호 기능은 없습니다. 포트포워딩을 하지 말고 Tailscale을 쓰세요. 그러면 내 Tailscale 네트워크에 있는 사람만 서버에 닿을 수 있습니다.
+> [!TIP]
+> **친구끼리만 쓰는 서버:** 접속 비밀번호 기능은 없습니다. 포트포워딩을 하지 말고 Tailscale을 쓰세요. 그러면 내 Tailscale 네트워크에 있는 사람만 서버에 닿을 수 있습니다.
 
 ## 콘솔 명령어
 
@@ -121,7 +145,7 @@ RimLords Online은 여러 림월드 플레이어가 계속 돌아가는 행성 �
 
 `playerId`는 `STEAM_76561198…`처럼 생겼습니다. 누가 접속할 때 서버 창에 나오고 `audit`에서도 볼 수 있습니다. 플레이어의 세력 ID는 `FACTION_` 뒤에 플레이어 ID를 붙인 것입니다.
 
-**상태 보기**
+### 상태 보기
 
 | 명령 | 하는 일 |
 |---|---|
@@ -132,7 +156,7 @@ RimLords Online은 여러 림월드 플레이어가 계속 돌아가는 행성 �
 | `storyteller` | 지금 어느 플레이어의 게임이 월드 이벤트를 맡는지 |
 | `audit [분류]` | 최근 주요 기록 15건 |
 
-**플레이어 관리**
+### 플레이어 관리
 
 | 명령 | 하는 일 |
 |---|---|
@@ -143,7 +167,7 @@ RimLords Online은 여러 림월드 플레이어가 계속 돌아가는 행성 �
 | `capexempt remove <playerId 또는 닉네임>` / `capexempt list` | 예외 빼기, 목록 |
 | `steamtoken reset <playerId>` | PC를 바꾸거나 다시 설치한 플레이어에게 `STEAM_TOKEN_MISMATCH`가 뜰 때 |
 
-**월드 관리**
+### 월드 관리
 
 | 명령 | 하는 일 |
 |---|---|
@@ -156,7 +180,7 @@ RimLords Online은 여러 림월드 플레이어가 계속 돌아가는 행성 �
 | `modfp` | 서버가 요구하는 모드 목록과 모드 버전 보기 |
 | `modfp reset` | 그 값을 지우고, 다음에 접속하는 어드민에게서 다시 배우기 |
 
-**디스코드 라디오**
+### 디스코드 라디오
 
 | 명령 | 하는 일 |
 |---|---|
@@ -164,7 +188,7 @@ RimLords Online은 여러 림월드 플레이어가 계속 돌아가는 행성 �
 | `radio mute <playerId>` / `radio unmute <playerId>` | 플레이어의 송출 막기, 풀기 |
 | `radio unlink <playerId>` | 플레이어의 디스코드 연결 끊기 |
 
-**끄기**
+### 끄기
 
 | 명령 | 하는 일 |
 |---|---|
@@ -202,9 +226,12 @@ RimLords Online은 여러 림월드 플레이어가 계속 돌아가는 행성 �
 
 1. [Discord Developer Portal](https://discord.com/developers/applications)에서 봇을 만들고 **Message Content Intent**를 켭니다.
 2. 채널 보기, 메시지 보내기, 메시지 기록 보기, 반응 추가하기 권한으로 봇을 초대합니다.
-3. `WarEconomy.Server.exe` 옆에 봇 토큰만 적은 `discord_token.txt`를 만듭니다. **이 파일은 절대 공유하지 마세요.**
+3. `WarEconomy.Server.exe` 옆에 봇 토큰만 적은 `discord_token.txt`를 만듭니다.
 4. `server_balance_config.json`에 `DiscordGuildId`와 `DiscordRadioChannelId`를 적고 서버를 다시 켭니다.
 5. 플레이어는 게임의 세력 관리 창에서 코드를 받아 디스코드에 `/link <코드>`를 입력합니다.
+
+> [!CAUTION]
+> `discord_token.txt`는 절대 공유하지 마세요. 토큰을 가진 사람은 누구나 내 봇을 조종할 수 있습니다.
 
 ## 리눅스에서 돌리기
 
@@ -214,7 +241,8 @@ RimLords Online은 여러 림월드 플레이어가 계속 돌아가는 행성 �
 dotnet WarEconomy.Server.dll --port=7777
 ```
 
-처음 켜기 전에 `server_balance_config.template.json`을 `server_balance_config.json`으로 복사하세요. 이 파일이 없으면 공개 서버에 맞지 않는 내장 기본값을 씁니다. 처음 접속한 사람이 어드민이 되고, 스팀 접속만 받는 제한도 꺼집니다. 명령을 입력할 수 있도록 `tmux`나 `screen` 안에서 켜세요.
+> [!WARNING]
+> 처음 켜기 전에 `server_balance_config.template.json`을 `server_balance_config.json`으로 복사하세요. 이 파일이 없으면 공개 서버에 맞지 않는 내장 기본값을 씁니다. 처음 접속한 사람이 어드민이 되고, 스팀 접속만 받는 제한도 꺼집니다. 명령을 입력할 수 있도록 `tmux`나 `screen` 안에서 켜세요.
 
 ## 문제 해결
 
@@ -229,9 +257,14 @@ dotnet WarEconomy.Server.dll --port=7777
 
 그래도 안 되면 서버 창의 마지막 몇 줄과 함께 [디스코드](https://discord.gg/dM9a7JYZWg)에 물어봐 주세요.
 
+<img src="media/page/ko_links.png" alt="커뮤니티와 후원" width="100%">
+
+- [**디스코드**](https://discord.gg/dM9a7JYZWg): 이웃 찾기, 질문, 버그 제보
+- [**스팀 창작마당**](https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470): 모드 받기
+- [**서버 후원**](https://litt.ly/rimlord)
+
 ## 정보
 
 - RimLords Online은 AI(Claude)의 도움을 받아 개발합니다.
 - 오픈소스 [RimWorld Multiplayer 모드](https://github.com/rwmt/Multiplayer)(MIT)의 코드를 고쳐 쓴 부분이 있습니다. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)를 보세요.
 - 팬이 만든 프로젝트이며 Ludeon Studios와 관련이 없습니다.
-- 서버 후원: https://litt.ly/rimlord
