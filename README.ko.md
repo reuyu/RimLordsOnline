@@ -37,15 +37,15 @@
 
 | | RimLords Online | Multiplayer | RimWorld Together |
 |---|---|---|---|
-| 림월드 1.7 | 됨 | 최신 배포는 1.6용입니다. 1.7 지원은 열려 있는 풀 리퀘스트에 있습니다. | 됨 |
-| 다른 사람이 없을 때 하기 | 됨, 전용 서버 | 함께 접속해서 노는 모드. 보통 한 사람이 호스트. 독립 서버는 "for testing"(시험용)으로 제공 | 됨, 전용 서버 |
-| 정착지마다 다른 배속 | 됨 | "async time" 옵션 | 됨 |
-| 같은 맵에서 실시간으로 | 됨, 모드의 핵심 | 됨, 모드의 핵심 | 2026년부터 온라인 방문. 실시간 습격은 시험 기능 |
-| 접속하지 않은 사람 습격 | 그 사람의 실제 정착지에서 싸우고 결과가 남음 | 한 게임을 함께 씀 | 마지막 저장본 사본을 씀. 실제 게임은 바뀌지 않음 |
-| 영주·봉신·세금·국경·성벽 | 됨 | 멀티팩션은 베타 옵션 | 플레이어 길드 |
-| 모드 | 모두 같은 목록. 없는 모드는 창에서 설치 | 목록과 설정이 모두 같아야 함. 큰 호환 목록 | 필수·선택·금지 모드 |
+| 림월드 1.7 | O | O | O |
+| 다른 사람이 없을 때 하기 | O | 보통 한 사람이 호스트.  | O |
+| 정착지마다 다른 배속 | O | O | O |
+| 같은 맵에서 실시간으로 | O | O | X |
+| 접속하지 않은 사람 습격 | O | 한 게임을 함께 씀 | X |
+| 영주·봉신·세금·국경·성벽 | O | X | 플레이어 길드 기능 |
+| 모드 | 디싱크 없음 | 디싱크 있음(주기적으로 상태 동기화 필요) | 플레이어간 각기 다른 모드 사용 |
 
-2026-12-29에 확인했습니다. 1.7을 하고, 친구들이 서로 다른 시간에 놀고, 습격과 정치가 월드를 실제로 바꾸기를 원하면 **RimLords Online**이 가장 잘 맞습니다. 모두가 동시에 한 정착지를 함께 하려면 **Multiplayer**, 모드 목록을 가장 유연하게 쓰려면 **RimWorld Together**가 잘 맞습니다. [자주 묻는 질문](docs/FAQ.ko.md)도 보세요.
+2026-12-29에 확인했습니다. 소규모 플레이는 물론 대규모 멀티 팩션으로 디싱크 없이 모드를 추가하거나, 습격과 정치가 월드를 실제로 바꾸는 멀티플레이를 원하면 **RimLords Online**이 가장 잘 맞습니다. [자주 묻는 질문](docs/FAQ.ko.md)도 보세요.
 
 <img src="media/page/ko_join.png" alt="참가 방법" width="100%">
 
@@ -61,6 +61,20 @@
 
 > [!TIP]
 > 모드 목록이 서버와 다르면 무엇이 다른지 창에 나옵니다. 그 창에서 없는 모드를 구독하고, 순서를 맞추고, 게임을 다시 켤 수 있습니다. 원래 쓰던 모드 목록은 저장됩니다.
+
+## 호환 모드
+
+| 멀티플레이에서 확인한 모드 | 시험한 내용 |
+|---|---|
+| [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) | 필수 |
+| [Nice Bill Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3520130671) | 손님이 호스트의 맵에서 자기 작업대의 청구서를 바꿉니다. |
+| [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009) | 손님이 호스트의 맵에서 벽의 재료를 바꿉니다. 원판 Replace Stuff가 아니라 이 판을 쓰세요. |
+
+**우리 모드와 함께 오류 없이 켜지는 모드:** [Pick Up And Haul](https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058) · [RimHUD](https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027) · [No Burn Metal](https://steamcommunity.com/sharedfiles/filedetails/?id=1923990111) · [Silent Doors (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2012447929) · [Less Stupid Romance Attempt (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2014603702) · [No Random Relations](https://steamcommunity.com/sharedfiles/filedetails/?id=2583377522) · [Nice Health Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3328729902) · [Auto-Cut Blight - 1.6](https://steamcommunity.com/sharedfiles/filedetails/?id=3520167264) · [Milky Way](https://steamcommunity.com/sharedfiles/filedetails/?id=3773448562). 이 모드들의 설정은 서버 설정에 맞춰집니다. 단, RimHUD는 각자의 화면 설정을 그대로 씁니다. 시험할 때 우리 모드를 이 모드들보다 위에 두었습니다. 모든 기능을 멀티플레이에서 시험해 보지는 못했습니다.
+
+**아직 지원하지 않는 모드:** Vehicle Framework, Dubs Bad Hygiene.
+
+다른 모드도 될 수 있지만 시험해 보지 못했습니다. 한 서버의 모두가 같은 모드 목록을 써야 하니 친구들과 먼저 시험해 보고, 잘 되는 모드를 [디스코드](https://discord.gg/dM9a7JYZWg)로 알려 주세요.
 
 <img src="media/page/ko_server.png" alt="내 서버 열기" width="100%">
 

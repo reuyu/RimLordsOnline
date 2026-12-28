@@ -50,7 +50,7 @@ No. Our public server runs with all DLC turned off. If you host your own server,
 
 ## Can I use other mods?
 
-Yes, if the server uses them. Every player must have the server's exact mod list. If yours is different, a window shows the difference, and it can subscribe to the missing Workshop mods, set the order and restart the game. Most mods have not been tested, so try your list with friends first.
+Yes, if the server uses them. Every player must have the server's exact mod list. If yours is different, a window shows the difference, and it can subscribe to the missing Workshop mods, set the order and restart the game. Most mods have not been tested, so try your list with friends first. See the [compatible mods](../README.md#compatible-mods).
 
 ## Can I keep playing my existing save?
 

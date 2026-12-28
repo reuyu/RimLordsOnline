@@ -37,15 +37,15 @@ The two best-known RimWorld multiplayer mods are **Multiplayer** (Zetrith, rwmt)
 
 | | RimLords Online | Multiplayer | RimWorld Together |
 |---|---|---|---|
-| RimWorld 1.7 | Yes | Latest release is for 1.6. 1.7 support is in open pull requests. | Yes |
-| Play while others are offline | Yes, on a dedicated server | Made for live play together. Usually a player hosts. A newer standalone server is offered "for testing". | Yes, on a dedicated server |
-| Each colony at its own speed | Yes | Optional "async time" | Yes |
-| Same map, live | Yes, the core of the mod | Yes, the core of the mod | Online visiting since 2026. Live raiding is experimental. |
-| Raid an offline player | Played on their real colony. The result is kept. | One shared game | Uses a copy of their last save. Their real game is not changed. |
-| Lords, vassals, taxes, borders, walls | Yes | Multifaction is a beta option | Player guilds |
-| Mods | Same list for everyone. A window installs missing ones. | Same list and settings for everyone. Large compatibility list. | Required, optional or forbidden mods |
+| RimWorld 1.7 | Yes | Yes | Yes |
+| Play while others are offline | Yes | Usually one player hosts. | Yes |
+| Each colony at its own speed | Yes | Yes | Yes |
+| Same map, live | Yes | Yes | No |
+| Raid an offline player | Yes | One shared game | No |
+| Lords, vassals, taxes, borders, walls | Yes | No | Player guilds |
+| Mods | No desyncs | Desyncs happen (needs a regular state sync) | Each player can use different mods |
 
-Checked on 2026-12-29. **RimLords Online fits best** if you play 1.7, your group plays at different times, and you want raids and politics that really change the world. **Multiplayer fits best** if everyone plays one colony together at the same time. **RimWorld Together fits best** if you want the most flexible mod lists. See also the [FAQ](docs/FAQ.md).
+Checked on 2026-12-29. **RimLords Online fits best** if you want multiplayer, from a small group up to many factions, where you can add mods without desyncs and where raids and politics really change the world. See also the [FAQ](docs/FAQ.md).
 
 <img src="media/page/en_join.png" alt="How to join" width="100%">
 
@@ -61,6 +61,20 @@ Our public server is open to everyone.
 
 > [!TIP]
 > If your mod list differs from the server's, a window shows what is different. It can subscribe to the missing mods, set the order and restart for you. Your old mod list is saved.
+
+## Compatible mods
+
+| Checked in multiplayer | What we tested |
+|---|---|
+| [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077) | Required |
+| [Nice Bill Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3520130671) | A visitor changes the bills of their own workbench on the host's map. |
+| [Replace Stuff - Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3526354009) | A visitor swaps the material of walls on the host's map. Use this version, not the original Replace Stuff. |
+
+**Starts with our mod without errors:** [Pick Up And Haul](https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058) · [RimHUD](https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027) · [No Burn Metal](https://steamcommunity.com/sharedfiles/filedetails/?id=1923990111) · [Silent Doors (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2012447929) · [Less Stupid Romance Attempt (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2014603702) · [No Random Relations](https://steamcommunity.com/sharedfiles/filedetails/?id=2583377522) · [Nice Health Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=3328729902) · [Auto-Cut Blight - 1.6](https://steamcommunity.com/sharedfiles/filedetails/?id=3520167264) · [Milky Way](https://steamcommunity.com/sharedfiles/filedetails/?id=3773448562). The settings of these mods are matched to the server's, except RimHUD, which keeps your own screen settings. We put our mod above them in the load order. We have not tested every feature of these mods in multiplayer.
+
+**Not supported yet:** Vehicle Framework, Dubs Bad Hygiene.
+
+Other mods may work, but we have not tested them. Everyone on a server needs the same mod list, so try yours with friends first, and tell us on [Discord](https://discord.gg/dM9a7JYZWg) what works.
 
 <img src="media/page/en_server.png" alt="Host your own server" width="100%">
 

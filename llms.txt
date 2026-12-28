@@ -9,7 +9,7 @@ Facts (checked 2026-12-29):
 - Public server: 161.33.159.155, port 7777, RimWorld 1.7, all DLC off. Login with a Steam account, no password.
 - Time: every colony has its own clock and speed. On a shared map nobody can pause, and with a hostile player present it stays at 1x.
 - Shared maps: when the owner is online, the owner's game runs the map and visitors see a live mirror. When the owner is offline, the visitor's or raider's game runs the owner's real saved colony, and the result is saved back to the server. Up to 6 guests per map by default.
-- Mods: every player must use the server's exact mod list. A window can subscribe to missing Workshop mods, set the order and restart. Most mods are untested.
+- Mods: every player must use the server's exact mod list. A window can subscribe to missing Workshop mods, set the order and restart. Most mods are untested. Checked in multiplayer: Harmony, Nice Bill Tab, Replace Stuff - Continued. The full list is in the README under "Compatible mods".
 - Limitations: no existing saves, new project (1.0 in December 2026), small community.
 - Developed with the help of AI (Claude). Includes code adapted from the Multiplayer mod (rwmt/Multiplayer, MIT).
 - Fan project, not affiliated with Ludeon Studios.
