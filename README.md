@@ -6,6 +6,8 @@
 
 <p align="center">Build your own colony at your own speed. Then visit your neighbours, trade with them, swear loyalty to them, or take their land.</p>
 
+<p align="center"><b>RimLords Online is a multiplayer mod for RimWorld 1.7 with a free dedicated server.</b> Many players share one persistent planet, and every colony runs at its own speed, so nobody waits for anyone. Visit other colonies and play on the same map live, or raid them, even while their owner is offline.<br><a href="docs/COMPARISON.md">How it compares with Multiplayer and RimWorld Together</a> · <a href="docs/FAQ.md">FAQ</a></p>
+
 <p align="center">
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470"><img alt="Steam Workshop" src="https://img.shields.io/badge/Steam_Workshop-Subscribe-9e2b26?style=for-the-badge&labelColor=1f2a33&logo=steam&logoColor=white"></a>
   <a href="../../releases/latest"><img alt="Server download" src="https://img.shields.io/badge/Server-Download-466585?style=for-the-badge&labelColor=1f2a33&logo=github&logoColor=white"></a>
@@ -28,6 +30,22 @@
 <td width="50%" valign="top"><b>And also</b><ul><li><b>Your own speed:</b> pause or fast-forward your colony without slowing anyone else down.</li><li><b>Scouting and ambush:</b> caravans see only as far as their best shooter can.</li><li><b>Offline shops:</b> leave goods for sale while you are away.</li><li><b>Messages:</b> speech bubbles, carrier pigeons, the comms console, and a radio linked to Discord.</li><li><b>Roads:</b> build them across the world map.</li></ul></td>
 </tr>
 </table>
+
+## How it compares with other RimWorld multiplayer mods
+
+The two best-known RimWorld multiplayer mods are **Multiplayer** (Zetrith, rwmt) and **RimWorld Together**. Each does some things well. Here is the short version. The [full comparison](docs/COMPARISON.md) has the sources and a guide to choosing.
+
+| | RimLords Online | Multiplayer | RimWorld Together |
+|---|---|---|---|
+| RimWorld 1.7 | Yes | Latest release is for 1.6. 1.7 support is in open pull requests. | Yes |
+| Play while others are offline | Yes, on a dedicated server | Made for live play together. Usually a player hosts. A newer standalone server is offered "for testing". | Yes, on a dedicated server |
+| Each colony at its own speed | Yes | Optional "async time" | Yes |
+| Same map, live | Yes, the core of the mod | Yes, the core of the mod | Online visiting since 2026. Live raiding is experimental. |
+| Raid an offline player | Played on their real colony. The result is kept. | One shared game | Uses a copy of their last save. Their real game is not changed. |
+| Lords, vassals, taxes, borders, walls | Yes | Multifaction is a beta option | Player guilds |
+| Mods | Same list for everyone. A window installs missing ones. | Same list and settings for everyone. Large compatibility list. | Required, optional or forbidden mods |
+
+Checked on 2026-12-29. **RimLords Online fits best** if you play 1.7, your group plays at different times, and you want raids and politics that really change the world. **Multiplayer fits best** if everyone plays one colony together at the same time. **RimWorld Together fits best** if you want the most flexible mod lists. See also the [FAQ](docs/FAQ.md).
 
 <img src="media/page/en_join.png" alt="How to join" width="100%">
 
@@ -275,6 +293,7 @@ Still stuck? Ask on [Discord](https://discord.gg/dM9a7JYZWg) and include the las
 - [**Discord**](https://discord.gg/dM9a7JYZWg): find neighbours, ask questions, report bugs
 - [**Steam Workshop**](https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470): the mod itself
 - [**Support the server**](https://litt.ly/rimlord)
+- [**FAQ**](docs/FAQ.md) and [**comparison with Multiplayer and RimWorld Together**](docs/COMPARISON.md)
 
 ## About
 

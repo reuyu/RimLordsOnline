@@ -6,6 +6,8 @@
 
 <p align="center">내 정착지는 내 속도로 키우세요. 그러다 이웃을 찾아가 거래하고, 충성을 맹세하고, 땅을 빼앗을 수도 있습니다.</p>
 
+<p align="center"><b>RimLords Online은 무료 전용 서버가 있는 림월드 1.7 멀티플레이 모드입니다.</b> 여러 플레이어가 계속 이어지는 행성 하나를 함께 쓰고, 정착지마다 배속이 따로라서 아무도 누구를 기다리지 않습니다. 다른 정착지를 찾아가 같은 맵에서 실시간으로 함께 놀거나, 주인이 접속해 있지 않을 때도 습격할 수 있습니다.<br><a href="docs/COMPARISON.ko.md">Multiplayer, RimWorld Together와 비교</a> · <a href="docs/FAQ.ko.md">자주 묻는 질문</a></p>
+
 <p align="center">
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470"><img alt="Steam Workshop" src="https://img.shields.io/badge/Steam_Workshop-Subscribe-9e2b26?style=for-the-badge&labelColor=1f2a33&logo=steam&logoColor=white"></a>
   <a href="../../releases/latest"><img alt="Server download" src="https://img.shields.io/badge/Server-Download-466585?style=for-the-badge&labelColor=1f2a33&logo=github&logoColor=white"></a>
@@ -28,6 +30,22 @@
 <td width="50%" valign="top"><b>이런 것도 있습니다</b><ul><li><b>정착지마다 다른 배속:</b> 내 정착지를 멈추거나 빨리 돌려도 다른 사람은 느려지지 않습니다.</li><li><b>정찰과 매복:</b> 상단은 가장 총을 잘 쏘는 사람의 실력만큼만 멀리 봅니다.</li><li><b>오프라인 판매:</b> 접속하지 않은 동안 팔 물건을 내놓을 수 있습니다.</li><li><b>연락:</b> 말풍선 채팅, 전서구, 통신 콘솔, 디스코드와 이어진 라디오가 있습니다.</li><li><b>도로:</b> 월드맵에 도로를 놓을 수 있습니다.</li></ul></td>
 </tr>
 </table>
+
+## 다른 림월드 멀티 모드와 비교
+
+가장 많이 알려진 림월드 멀티 모드는 **Multiplayer**(Zetrith, rwmt)와 **RimWorld Together**입니다. 저마다 잘하는 것이 있습니다. 아래는 짧게 줄인 것이고, 출처와 고르는 법은 [전체 비교](docs/COMPARISON.ko.md)에 있습니다.
+
+| | RimLords Online | Multiplayer | RimWorld Together |
+|---|---|---|---|
+| 림월드 1.7 | 됨 | 최신 배포는 1.6용입니다. 1.7 지원은 열려 있는 풀 리퀘스트에 있습니다. | 됨 |
+| 다른 사람이 없을 때 하기 | 됨, 전용 서버 | 함께 접속해서 노는 모드. 보통 한 사람이 호스트. 독립 서버는 "for testing"(시험용)으로 제공 | 됨, 전용 서버 |
+| 정착지마다 다른 배속 | 됨 | "async time" 옵션 | 됨 |
+| 같은 맵에서 실시간으로 | 됨, 모드의 핵심 | 됨, 모드의 핵심 | 2026년부터 온라인 방문. 실시간 습격은 시험 기능 |
+| 접속하지 않은 사람 습격 | 그 사람의 실제 정착지에서 싸우고 결과가 남음 | 한 게임을 함께 씀 | 마지막 저장본 사본을 씀. 실제 게임은 바뀌지 않음 |
+| 영주·봉신·세금·국경·성벽 | 됨 | 멀티팩션은 베타 옵션 | 플레이어 길드 |
+| 모드 | 모두 같은 목록. 없는 모드는 창에서 설치 | 목록과 설정이 모두 같아야 함. 큰 호환 목록 | 필수·선택·금지 모드 |
+
+2026-12-29에 확인했습니다. 1.7을 하고, 친구들이 서로 다른 시간에 놀고, 습격과 정치가 월드를 실제로 바꾸기를 원하면 **RimLords Online**이 가장 잘 맞습니다. 모두가 동시에 한 정착지를 함께 하려면 **Multiplayer**, 모드 목록을 가장 유연하게 쓰려면 **RimWorld Together**가 잘 맞습니다. [자주 묻는 질문](docs/FAQ.ko.md)도 보세요.
 
 <img src="media/page/ko_join.png" alt="참가 방법" width="100%">
 
@@ -275,6 +293,7 @@ dotnet WarEconomy.Server.dll --port=7777
 - [**디스코드**](https://discord.gg/dM9a7JYZWg): 이웃 찾기, 질문, 버그 제보
 - [**스팀 창작마당**](https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470): 모드 받기
 - [**서버 후원**](https://litt.ly/rimlord)
+- [**자주 묻는 질문**](docs/FAQ.ko.md), [**Multiplayer·RimWorld Together와 비교**](docs/COMPARISON.ko.md)
 
 ## 정보
 

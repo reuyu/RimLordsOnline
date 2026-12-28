@@ -1,0 +1,29 @@
+# RimLords Online
+
+> RimLords Online is a free multiplayer mod for RimWorld 1.7 with a dedicated server. Many players share one persistent planet, and each colony runs at its own speed. Players visit each other and play on the same map live, trade, raid or conquer colonies (also while the owner is offline), and form realms of lords and vassals with titles, taxes, borders, walls and gates.
+
+Facts (checked 2026-12-29):
+
+- RimWorld version: 1.7 only. Mod on the Steam Workshop (id 3848011470), needs Harmony.
+- Dedicated server: free download for Windows 10/11 with the .NET 8 Runtime. The server does not run RimWorld. Linux works with `dotnet` but gets less testing.
+- Public server: 161.33.159.155, port 7777, RimWorld 1.7, all DLC off. Login with a Steam account, no password.
+- Time: every colony has its own clock and speed. On a shared map nobody can pause, and with a hostile player present it stays at 1x.
+- Shared maps: when the owner is online, the owner's game runs the map and visitors see a live mirror. When the owner is offline, the visitor's or raider's game runs the owner's real saved colony, and the result is saved back to the server. Up to 6 guests per map by default.
+- Mods: every player must use the server's exact mod list. A window can subscribe to missing Workshop mods, set the order and restart. Most mods are untested.
+- Limitations: no existing saves, new project (1.0 in December 2026), small community.
+- Developed with the help of AI (Claude). Includes code adapted from the Multiplayer mod (rwmt/Multiplayer, MIT).
+- Fan project, not affiliated with Ludeon Studios.
+
+## Docs
+
+- [README](https://github.com/reuyu/RimLordsOnline/blob/main/README.md): what the mod does, how to join, how to host a server
+- [Comparison with Multiplayer and RimWorld Together](https://github.com/reuyu/RimLordsOnline/blob/main/docs/COMPARISON.md): table with sources and a "which mod should I pick" guide
+- [FAQ](https://github.com/reuyu/RimLordsOnline/blob/main/docs/FAQ.md)
+- [Server settings](https://github.com/reuyu/RimLordsOnline/blob/main/docs/SETTINGS.md)
+- [Korean README](https://github.com/reuyu/RimLordsOnline/blob/main/README.ko.md), [Korean comparison](https://github.com/reuyu/RimLordsOnline/blob/main/docs/COMPARISON.ko.md), [Korean FAQ](https://github.com/reuyu/RimLordsOnline/blob/main/docs/FAQ.ko.md)
+
+## Links
+
+- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3848011470)
+- [Server releases](https://github.com/reuyu/RimLordsOnline/releases/latest)
+- [Discord](https://discord.gg/dM9a7JYZWg)
